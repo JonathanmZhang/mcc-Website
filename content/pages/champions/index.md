@@ -3,7 +3,7 @@ url: /champions
 title: Club Champions
 ---
 - 2026: Zihan Hong
-  {{% image src="/pics/champions/2026champion.jpg" height="400"
+  {{% image src="/pics/champions/2026champion.heic" height="400"
   caption="2026 Club Champion:<br>Zihan Hong" %}}
 
 - 2025: Adam Cheng

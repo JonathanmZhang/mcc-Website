@@ -34,11 +34,10 @@ title: Our Team
 <!--{{% image height="250" src="/pics/members/RileyKhan.jpg" caption="**Riley Khan** <br>Wednesday Arbiter <br>‎ " %}} -->
 
 {{% image height="250" src="/pics/members/VivianLiu.jpg" caption="**Vivian Liu** <br>Wednesday and Friday Director" %}}
-" %}}
 
 {{% image height="250" src="/pics/members/DentonCockburn.jpg" caption="**Denton Cockburn** <br>Monday TD <br>‎ " %}}
 
-{{% image height="250" src="/pics/members/GerhardTrippen.jpg" caption="**Gerhard Trippen** <br>Friday TD <br>‎ 
+{{% image height="250" src="/pics/members/GerhardTrippen.jpg" caption="**Gerhard Trippen** <br>Friday TD <br>‎ " %}}
 
 {{% image height="250" src="/pics/members/KevinHong.jpg" caption="**Kevin Hong** <br>System Developer <br>‎ " %}}
 
