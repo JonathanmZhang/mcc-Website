@@ -33,9 +33,9 @@ title: Our Team
 
 <!--{{% image height="250" src="/pics/members/RileyKhan.jpg" caption="**Riley Khan** <br>Wednesday Arbiter <br>‎ " %}} -->
 
-{{% image height="250" src="/pics/members/VivianLiu.jpg" caption="**Vivian Liu** <br>Wednesday and Friday Director" %}}
+{{% image height="250" src="/pics/members/VivianLiu.jpg" caption="**Vivian Liu** <br>Wednesday and Friday Director " %}}
 
-{{% image height="250" src="/pics/members/DentonCockburn.jpg" caption="**Denton Cockburn** <br>Monday TD <br>‎ " %}}
+{{% image height="250" src="/pics/members/DentonCockburn.jpg" caption="**Denton Cockburn** <br>Monday TD " %}}
 
 {{% image height="250" src="/pics/members/GerhardTrippen.jpg" caption="**Gerhard Trippen** <br>Friday TD <br>‎ " %}}
 
@@ -47,7 +47,7 @@ title: Our Team
 
 <!-- {{% image height="250" src="/pics/members/JackieVuong.jpg" caption="**Jackie Vuong** <br>Wednesday General Assistant" %}} -->
 
-{{% image height="250" src="/pics/members/RodPolako.jpg" caption="**Rod Polako** <br>Orientation Coordinator, Tuesday and Thursday Coach" %}}
+{{% image height="250" src="/pics/members/RodPolako.jpg" caption="**Rod Polako** <br>Orientation Coordinator, Coach" %}}
 
 {{% image height="250" src="/pics/members/DevendrakumarPipalia.jpg" caption="**Devendrakumar Pipalia** <br>Friday General Assistant, Arbiter" %}}
 
