@@ -13,11 +13,11 @@ title: Our Team
 
 {{% image height="250" src="/pics/members/UndriadiBenggawan.jpg" caption="**Undriadi Benggawan** <br>Overseer" %}}
 
-{{% image height="250" src="/pics/members/DewuZhang.jpg" caption="**Dewu Zhang** <br>Tournament Director" %}}
+{{% image height="250" src="/pics/members/AnnaPan.jpg" caption="**Anna Pan** <br>President" %}}
 
-{{% image height="250" src="/pics/members/ShawnLiu.jpg" caption="**Shawn Liu** <br>TD, Arbiter, Public Relations" %}}
+{{% image height="250" src="/pics/members/DewuZhang.jpg" caption="**Dewu Zhang** <br>Vice President" %}}
 
-{{% image height="250" src="/pics/members/AnnaPan.jpg" caption="**Anna Pan** <br>Director, Organizer, <br>Treasurer, Membership" %}}
+{{% image height="250" src="/pics/members/ShawnLiu.jpg" caption="**Shawn Liu** <br>Monday Director, Public Relations" %}}
 
 <!-- {{% image height="250" src="/pics/members/MinZhou.jpg" caption="**Min Zhou** <br>Accountant <br>‎ " %}} -->
 
@@ -33,11 +33,12 @@ title: Our Team
 
 <!--{{% image height="250" src="/pics/members/RileyKhan.jpg" caption="**Riley Khan** <br>Wednesday Arbiter <br>‎ " %}} -->
 
-{{% image height="250" src="/pics/members/VivianLiu.jpg" caption="**Vivian Liu** <br>Acting Friday Director, <br>General Assistant" %}}
+{{% image height="250" src="/pics/members/VivianLiu.jpg" caption="**Vivian Liu** <br>Wednesday and Friday Director" %}}
+" %}}
 
-{{% image height="250" src="/pics/members/GerhardTrippen.jpg" caption="**Gerhard Trippen** <br>Friday Arbiter <br>‎ " %}}
+{{% image height="250" src="/pics/members/DentonCockburn.jpg" caption="**Denton Cockburn** <br>Monday TD <br>‎ " %}}
 
-{{% image height="250" src="/pics/members/DentonCockburn.jpg" caption="**Denton Cockburn** <br>Monday Coach, Arbiter <br>‎ " %}}
+{{% image height="250" src="/pics/members/GerhardTrippen.jpg" caption="**Gerhard Trippen** <br>Friday TD <br>‎ 
 
 {{% image height="250" src="/pics/members/KevinHong.jpg" caption="**Kevin Hong** <br>System Developer <br>‎ " %}}
 
@@ -47,7 +48,7 @@ title: Our Team
 
 <!-- {{% image height="250" src="/pics/members/JackieVuong.jpg" caption="**Jackie Vuong** <br>Wednesday General Assistant" %}} -->
 
-{{% image height="250" src="/pics/members/RodPolako.jpg" caption="**Rod Polako** <br>Orientation Coordinator, Coach" %}}
+{{% image height="250" src="/pics/members/RodPolako.jpg" caption="**Rod Polako** <br>Orientation Coordinator, Tuesday and Thursday Coach" %}}
 
 {{% image height="250" src="/pics/members/DevendrakumarPipalia.jpg" caption="**Devendrakumar Pipalia** <br>Friday General Assistant, Arbiter" %}}
 
