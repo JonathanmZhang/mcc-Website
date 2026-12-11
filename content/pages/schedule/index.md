@@ -18,7 +18,7 @@ Jump to [Adults-Wednesday](#adults---wednesday), [Youth-Monday](#youth---monday)
 {{< csv-to-table data="2027Thursday.csv" table_class="schedule" >}}
 
 ### Youth - Friday
-{{< csv-to-table data="2027riday.csv" table_class="schedule" >}}
+{{< csv-to-table data="2027Friday.csv" table_class="schedule" >}}
 
 
 <style>
