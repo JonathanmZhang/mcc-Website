@@ -6,4 +6,4 @@ Starting January 1, 2027, our Wednesday Tournaments are expanding to four sectio
 
 To give players more opportunities to compete at a higher level and earn official ratings, both the Open and U1700 sections will be CFC- and FIDE-rated.
 
-Section Placement: Players will be placed into sections based on their highest published CFC or FIDE rating prior to the start of the tournament.
+Section Placement: Players will be placed into sections based on the higher of their current CFC or FIDE ratings at the time they join the tournament.
