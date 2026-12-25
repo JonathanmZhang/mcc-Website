@@ -3,7 +3,7 @@ url: /links/
 title: Useful Links
 ---
 
-#### Nearby Chess Clubs:
+### Nearby Chess Clubs
 - [Greater Toronto Chess League](https://torontochess.ca/) - Chess events and activities across the Greater Toronto Area.
 - [Burlington Chess Club (Ontario)](https://www.burlingtonchessclub.com/)
 - [Hamilton City Chess Club (Ontario)](https://hamiltonchessclub.blogspot.com/)
