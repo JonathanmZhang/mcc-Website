@@ -8,18 +8,27 @@ title: Useful Links
 - [Burlington Chess Club (Ontario)](https://www.burlingtonchessclub.com/)
 - [Hamilton City Chess Club (Ontario)](https://hamiltonchessclub.blogspot.com/)
 
-#### Other Helpful Links:
-- [Chess Federation of Canada](http://www.chess.ca/) - Canada's national chess federation. Find player ratings, tournament information, and other chess resources.
-- [FIDE](https://www.fide.com/) - The international governing body for chess.
+### Chess Organizations & Ratings
+- [Chess Federation of Canada (CFC)](http://www.chess.ca/) - Canada's national chess federation. Find player ratings, tournaments, and other chess resources.
+- [International Chess Federation (FIDE)](https://www.fide.com/) - The international governing body for chess.
 - [Chess'n Math Association](https://chess-math.org/) - Chess programs and tournaments for school-aged children.
-- <!-- - [ChessTalk](http://www.chesstalk.com/) - Canada's chess forum -->
-- [Chesskid.com](https://www.chesskid.com/) - Under 13s, a kid-friendly platform for learning and playing chess.
-- [Chess.com](https://www.chess.com/) - Over 13s, play chess online, solve puzzles, and improve your skills.
-- [Chessbase](http://www.chessbase.com/) - Chess software, databases, news, and training resources.
-- [strategygames.ca](https://strategygames.ca/) - Chess sets, clocks, accessories, and other board games.
-- [How to get better at chess](https://alessandrobonafede.com/chess/improve/) - Chess articles by IM Alessandro Bonafede.
 
-#### Ever tried correspondence chess?
-- [chess.com](https://www.chess.com/daily) - Daily Chess (a modern option)
-- [lichess.org](https://lichess.org/) - Another popular chess website
-- [ICCF](http://www.iccf.com/) - International Correspondence Chess Federation
+### Online Chess Platforms
+- [Chess.com](https://www.chess.com/) - Play chess online, solve puzzles, and improve your skills.
+- [Lichess](https://lichess.org/) - A free online chess platform offering games, puzzles, and training tools.
+- [ChessKid](https://www.chesskid.com/) - A kid-friendly platform for learning and playing chess.
+
+### Chess Learning & Improvement
+- [ChessBase](http://www.chessbase.com/) - Chess software, databases, news, and training resources.
+- [How to Get Better at Chess](https://alessandrobonafede.com/chess/improve/) - Chess improvement articles by International Master Alessandro Bonafede.
+
+### Chess Equipment & Supplies
+- [Strategy Games](https://strategygames.ca/) - Chess sets, clocks, accessories, and other board games.
+
+
+### Chess News & Community
+- [CFC Forums](http://www.chesscanada.info/forum/forum.php) - A Canadian chess discussion forum for news, tournaments, events, andcussions.
+<!--
+- [ChessTalk](http://www.chesstalk.com/) - A Canadian chess discussion forum.
+-->
+
