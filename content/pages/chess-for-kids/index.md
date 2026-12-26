@@ -3,14 +3,13 @@ url: /chess-for-kids
 title: Chess For Kids
 ---
 
-If you are new to in-person chess, and you want to learn about chess notation and etiquette, it is highly recommended to go through this [study](https://lichess.org/study/ZZv5Yg6D/EFVvusEf). Special thanks to our Monday Coach Ethan for sharing these materials.
-
-Mississauga Chess Club provides a friendly and welcoming environment where children and youth can enjoy playing chess, develop their skills, and make new friends.<br><br>
+Mississauga Chess Club provides a friendly and welcoming environment where children and youth can enjoy playing chess, develop their skills, and make new friends.
 
 Juniors with a <strong>CFC rating above 1200</strong> are also welcome to join our Wednesday Adult Club.
 
 We play regular CFC rated tournaments alongside fun chess days.
 
+If you are new to in-person chess, and you want to learn about chess notation and etiquette, it is highly recommended to go through this [study](https://lichess.org/study/ZZv5Yg6D/EFVvusEf). Special thanks to our Coach Ethan for sharing these materials.
 
 Family membership is available, check [here](/membership) for details.
 
