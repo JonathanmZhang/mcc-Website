@@ -1,6 +1,6 @@
 ---
 ---
-**<h3>Welcome to the Mississauga Chess Club, Canada's biggest chess club!</h3>**
+**<h4>Welcome to the Mississauga Chess Club, Canada's biggest chess club!</h4>**
 
 **[MCC Expands Through New Partnership](member-stories/MCC-Expands-Through-New-Partnership/)**
 
