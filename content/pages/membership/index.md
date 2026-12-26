@@ -4,12 +4,15 @@ title: Membership
 ---
 
 ### Become a Mississauga Chess Club Member!
-The first visit is free, and membership is paid annually from the week you join.
+The first visit is free. Membership is valid for one year, starting from the week you join.
 
-We only accept cheque and EMT (e-transfer) as payment. <br>If you use a cheque, please make it payable to "Mississauga Chess Club." There will be **no refunds**.
+We accept payment by cheque or e-transfer only. Cheques should be made payable to <br> **Mississauga Chess Club**.
 
-If you want to play in Wednesday tournaments, you must also pay the CFC membership fee (listed below). <br>
-For juniors attending the club on Monday and Friday, you are not required to pay the CFC membership fee, but you still need a [CFC ID](https://www.chess.ca/en/players/membership-join/).
+**All membership fees are non-refundable.**
+
+To participate in Wednesday rated tournaments, you must also have an active CFC membership. The membership fees are listed below. <br>
+
+Junior members attending Monday, Tuesday, Thursday and Friday sessions are not required to pay the CFC membership fee, but they must still need a CFC [CFC ID](https://www.chess.ca/en/players/membership-join/).
 
 Membership fees are listed below:
 #### Mississauga Chess Club Membership Fees
