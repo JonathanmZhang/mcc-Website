@@ -5,7 +5,7 @@
 
 The Mississauga Chess Club is Canada's largest chess club, welcoming players of all ages and skill levels, from beginners to masters.
 
-Our adult club offers regular rated tournaments, including Blitz (3 minutes + 2-second increment), Rapid (10 minutes + 2-second increment), and Standard (60 minutes + 30-second delay), as well as fun, casual chess nights.
+Our adult club offers regular rated tournaments, including Blitz (3 minutes + 2-second increment), Rapid (10 minutes + 2-second increment), and Standard (60 minutes + 30-second delay or 45 minutes + 30-second increment), as well as fun, casual chess nights.
 
 Our youth club hosts regular 5- or 6-week Rapid tournaments (25 minutes + 5-second increment), providing young players with opportunities to develop their skills and gain competitive experience.
 
