@@ -5,13 +5,11 @@ title: Chess For Kids
 
 If you are new to in-person chess, and you want to learn about chess notation and etiquette, it is highly recommended to go through this [study](https://lichess.org/study/ZZv5Yg6D/EFVvusEf). Special thanks to our Monday Coach Ethan for sharing these materials.
 
-Mississauga Chess Club offers a friendly environment for kids and youth to play each other.
-Juniors with a CFC rating over 1200 can join our Wednesday club.
+Mississauga Chess Club provides a friendly and welcoming environment where children and youth can enjoy playing chess, develop their skills, and make new friends.<br><br>
 
-We play regular 6-week CFC rated tournaments alongside fun chess days.
+Juniors with a <strong>CFC rating above 1200</strong> are also welcome to join our Wednesday Adult Club.
 
-**NEW!** This year, we are offering members **FREE** lessons before and after
-the weekly tournament games, starting from 6:30 PM - 7:00 PM and 8:00 PM - 8:30 PM.
+We play regular CFC rated tournaments alongside fun chess days.
 
 
 Family membership is available, check [here](/membership) for details.
@@ -25,7 +23,7 @@ Family membership is available, check [here](/membership) for details.
 - A: We receive many inquiries asking this question.
   To answer this question, ask your child if they know how the chess pieces move.
 
-  If the answer is YES, we hope to see you next Monday at 6:45pm!
+  If the answer is YES, we'd love to welcome your child! Please email us to join our waitlist or schedule a tryout session.
 
   If the answer is NO, your child is not ready for the chess club.
   We recommend you sit with your child and visit one of many websites that will teach the basics.
@@ -38,11 +36,11 @@ Family membership is available, check [here](/membership) for details.
   You will receive a chess rating so you can track your progress.
 
 #### Q: What happens at the club?
-- A: At the kids club on Mondays and Fridays, kids will play a few games each night.
+- A: At the kids club on Mondays, Tuesday, Thursday and Fridays, kids will play a few games each night.
   Most games are 'fun games' which will not be rated and can be played with anyone.
-  At around 7:30, the kids will be paired to play a 'tournament game' which will count towards their rating.
+  At around 7:15, the kids will be paired to play a 'tournament game' which will count towards their rating.
   There are two short lessons (30 mins) before and after the games, running
-  from 6:30 PM - 7:00 PM & 8:00 PM - 8:30 PM.
+  from 6:45 PM - 7:15 PM & 8:00 PM - 8:30 PM.
 
 #### Q: What are the benefits of playing chess?
 - Build Problem Solving
