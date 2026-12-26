@@ -1,6 +1,6 @@
 ---
 ---
-**<h4>Welcome to the Mississauga Chess Club, Canada's biggest chess club!</h4>**
+**<h3>Welcome to the Mississauga Chess Club, Canada's biggest chess club!</h3>**
 
 **[MCC Expands Through New Partnership](member-stories/MCC-Expands-Through-New-Partnership/)**
 
@@ -11,9 +11,9 @@
             padding: 22px;
             margin: 20px 0;">
 
-  <h3 style="color: #765600; margin-top: 0;">
+  <h4 style="color: #765600; margin-top: 0;">
     Membership & Registration Update
-  </h3>
+  </h4>
 
   <p>
     Our <strong>Monday, Wednesday, and Friday</strong>
