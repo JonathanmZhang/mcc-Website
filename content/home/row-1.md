@@ -4,7 +4,41 @@
 
 **[MCC Expands Through New Partnership](member-stories/MCC-Expands-Through-New-Partnership/)**
 
-**<h4> Our Monday, Wednesday, and Friday sessions are currently full. We are pleased to announce that our new location is now open, with a limited number of junior spots available on Tuesdays and Thursdays. Drop-in visits are not available at this time. If you are interested in joining our waitlist or scheduling a tryout session, please email mississaugachessclub@gmail.com. </h4>**
+<!-- Registration Notice -->
+<div style="background: #FFF8E6;
+            border-left: 5px solid #D4A017;
+            border-radius: 8px;
+            padding: 22px;
+            margin: 20px 0;">
+
+  <h3 style="color: #765600; margin-top: 0;">
+    Membership & Registration Update
+  </h3>
+
+  <p>
+    Our <strong>Monday, Wednesday, and Friday</strong>
+    sessions are currently full.
+  </p>
+
+  <p>
+    <strong>
+      Limited junior spots are available on Tuesdays
+      and Thursdays at our new Erindale Academy location.
+    </strong>
+  </p>
+
+  <p>
+    Drop-in visits are not available at this time.
+    If you're interested in joining our waitlist
+    or scheduling a tryout session, please contact us at
+    <a href="mailto:mississaugachessclub@gmail.com"
+       style="color: #17365D; font-weight: bold;">
+      mississaugachessclub@gmail.com
+    </a>.
+  </p>
+
+</div>
+
 
 **QUICK LINKS:** [2027 Schedule](/schedule/) [Tournament Results](/events) [Orientation Materials (*NEW*)](/lessons)
 
