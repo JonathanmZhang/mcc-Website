@@ -20,6 +20,7 @@ title: Useful Links
 
 ### Chess Learning & Improvement
 - [ChessBase](http://www.chessbase.com/) - Chess software, databases, news, and training resources.
+- [ChessProfiler](https://chessprofiler.com/) - Database of Canadian chess players and games, helping players analyze opponents and prepare for tournaments.
 - [How to Get Better at Chess](https://alessandrobonafede.com/chess/improve/) - Chess improvement articles by International Master Alessandro Bonafede.
 
 ### Chess Equipment & Supplies
