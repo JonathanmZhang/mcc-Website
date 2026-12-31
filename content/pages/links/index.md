@@ -3,20 +3,23 @@ url: /links/
 title: Useful Links
 ---
 
-### Nearby Chess Clubs
-- [Greater Toronto Chess League](https://torontochess.ca/) - Chess events and activities across the Greater Toronto Area.
-- [Burlington Chess Club (Ontario)](https://www.burlingtonchessclub.com/)
-- [Hamilton City Chess Club (Ontario)](https://hamiltonchessclub.blogspot.com/)
-
 ### Chess Organizations & Ratings
 - [Chess Federation of Canada (CFC)](http://www.chess.ca/) - Canada's national chess federation. Find player ratings, tournaments, and other chess resources.
 - [International Chess Federation (FIDE)](https://www.fide.com/) - The international governing body for chess.
-- [Chess'n Math Association](https://chess-math.org/) - Chess programs and tournaments for school-aged children.
+- [Chess'n Math Association (CMA)](https://chess-math.org/) - Chess programs and tournaments for school-aged children.
 
 ### Online Chess Platforms
 - [Chess.com](https://www.chess.com/) - Play chess online, solve puzzles, and improve your skills.
 - [Lichess](https://lichess.org/) - A free online chess platform offering games, puzzles, and training tools.
 - [ChessKid](https://www.chesskid.com/) - A kid-friendly platform for learning and playing chess.
+
+### Nearby Chess Clubs
+- [Greater Toronto Chess League](https://torontochess.ca/) - Chess events and activities across the Greater Toronto Area.
+- [Burlington Chess Club (Ontario)](https://www.burlingtonchessclub.com/)
+- [Hamilton City Chess Club (Ontario)](https://hamiltonchessclub.blogspot.com/)
+
+### Chess Tournaments & Events
+- [MyChess.Events](https://mychess.events/) - Discover chess tournaments, club events, and helpful resources.
 
 ### Chess Learning & Improvement
 - [ChessBase](http://www.chessbase.com/) - Chess software, databases, news, and training resources.
