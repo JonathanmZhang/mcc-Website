@@ -16,9 +16,7 @@ Feel free to contact us if you require further information.</p>
     caption="Designed by Faustine Liu" %}}
 
 ### More resources
-The club maintains a list of external resources which you may access.
-They are all free, and provide more ways to play and learn chess.
-We are not responsible for the content on any of these sites.
+The club maintains a list of external resources to help you explore more ways to play and learn chess. Please note that the club is not responsible for the content of these external websites.
 [ACCESS HERE](/links/)
 
 ### Have any other questions?
